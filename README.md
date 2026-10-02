@@ -22,5 +22,4 @@
 * **Telegram:** `@TryVPlatinum (1307502088)`
 
 --- 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Notavreal&theme=github)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=notavreal&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="notavreal" /></p>
