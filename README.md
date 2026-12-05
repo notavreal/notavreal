@@ -19,7 +19,12 @@
 <h2 align="center">📧 Contact me</h2>
 
 * **Discord:** `@Notav (782665805619658762)`
-* **Telegram:** `@TryVPlatinum (1307502088)`
 
 --- 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=notavreal&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="notavreal" /></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klaymm/klaymm/main/assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klaymm/klaymm/main/assets/github-snake.svg" />
+    <img alt="Змейка ест график вкладов" src="https://raw.githubusercontent.com/klaymm/klaymm/main/assets/github-snake.svg" />
+  </picture>
+</p>
